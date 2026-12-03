@@ -44,14 +44,15 @@
       </p>
 
       <div class="intro-slogan">SHOP. PLAY. DISCOVER.</div>
-
-      <button class="enter-button" id="enterButton">
-        <span data-fa="ورود به فروشگاه" data-en="ENTER STORE">
-          ورود به فروشگاه
-        </span>
-        <span class="button-arrow">←</span>
-      </button>
-
+<button class="enter-button" id="enterButton"
+  onclick="
+    document.getElementById('introScreen').classList.add('hide');
+    document.getElementById('mainSite').classList.add('show');
+    document.body.style.overflow = 'auto';
+    setTimeout(() => {
+      document.getElementById('introScreen').style.display = 'none';
+    }, 1100);
+  ">
      
     </div>
 
