@@ -574,3 +574,77 @@ footer span {
     transition-duration: .01ms !important;
   }
 }
+
+/* BOLDER CINEMATIC INTRO */
+
+.intro-content {
+  width: min(94%, 900px);
+}
+
+.intro-tag {
+  font-size: 14px;
+  font-weight: 900;
+  color: #ffffff;
+  border-color: #a96aff;
+  box-shadow: 0 0 25px #a34aff55;
+}
+
+.intro-logo {
+  font-size: clamp(85px, 15vw, 155px);
+  font-weight: 900;
+  letter-spacing: -9px;
+  text-shadow:
+    0 0 15px #ffffff80,
+    0 0 40px #a34aff,
+    0 0 85px #ff45a8;
+}
+
+.intro-content h2 {
+  font-size: clamp(30px, 5vw, 49px);
+  font-weight: 900;
+  color: #ffffff;
+  text-shadow: 0 0 25px #a34aff90;
+}
+
+.intro-description {
+  max-width: 650px;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 700;
+  color: #f0eaff;
+  line-height: 2.2;
+}
+
+.intro-slogan {
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 6px;
+  text-shadow: 0 0 20px #35e5ff;
+}
+
+.enter-button {
+  min-width: 240px;
+  padding: 19px 40px;
+  font-size: 18px;
+  font-weight: 900;
+  box-shadow: 0 0 35px #bd4bff90;
+}
+
+.intro-footer {
+  font-size: 12px;
+  font-weight: 800;
+  color: #c7b9e7;
+}
+
+@media (max-width: 600px) {
+  .intro-logo {
+    letter-spacing: -5px;
+  }
+
+  .intro-description {
+    font-size: 15px;
+  }
+
+  .intro-tag {
+    font-size: 11px;
+  }
+}
