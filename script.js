@@ -3,31 +3,8 @@ const introScreen = document.getElementById("introScreen");
 const mainSite = document.getElementById("mainSite");
 const enterButton = document.getElementById("enterButton");
 const countdownElement = document.getElementById("countdown");
-const loadingProgress = document.getElementById("loadingProgress");
 
-let remainingSeconds = 5;
-let hasEntered = false;
-let currentLanguage = "fa";
-let wheelRotation = 0;
 
-function enterStore() {
-  if (hasEntered) return;
-
-  hasEntered = true;
-  clearInterval(countdownTimer);
-
-  introScreen.classList.add("hide");
-  mainSite.classList.add("show");
-
-  document.body.style.overflow = "auto";
-
-  setTimeout(() => {
-    introScreen.style.display = "none";
-  }, 1100);
-}
-
-const countdownTimer = setInterval(() => {
-  remainingSeconds--;
 
   countdownElement.textContent = remainingSeconds;
   loadingProgress.style.width =
