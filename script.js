@@ -15,6 +15,16 @@ const countdownElement = document.getElementById("countdown");
   }
 }, 1000);
 
+function enterStore() {
+  introScreen.classList.add("hide");
+  mainSite.classList.add("show");
+  document.body.style.overflow = "auto";
+
+  setTimeout(() => {
+    introScreen.style.display = "none";
+  }, 1100);
+}
+
 enterButton.addEventListener("click", enterStore);
 
 document.body.style.overflow = "hidden";
