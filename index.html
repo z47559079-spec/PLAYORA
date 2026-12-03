@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PLAYORA | Shop. Play. Discover.</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">PLAY<span>ORA</span><i>.</i></a>
+
+    <nav>
+      <a href="#home" data-i18n="navHome">خانه</a>
+      <a href="#shop" data-i18n="navShop">فروشگاه</a>
+      <a href="#games" data-i18n="navGames">بازی‌ها</a>
+      <a href="#about" data-i18n="navAbout">درباره ما</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="language-btn" id="languageBtn">EN</button>
+      <button class="cart-btn" id="cartBtn">
+        <span data-i18n="cart">سبد خرید</span>
+        <b id="cartCount">0</b>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroTag">یک تجربه متفاوت از خرید</span>
+        <h1 data-i18n="heroTitle">خرید کن، بازی کن، <span>جایزه ببر!</span></h1>
+        <p data-i18n="heroText">
+          به دنیای PLAYORA خوش آمدی؛ جایی که خرید کردن فقط شروع ماجراست.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#shop" class="primary-btn" data-i18n="shopNow">شروع خرید</a>
+          <a href="#games" class="secondary-btn" data-i18n="playNow">بازی کن</a>
+        </div>
+
+        <div class="hero-stats">
+          <div><strong>01</strong><span data-i18n="statOne">خرید متفاوت</span></div>
+          <div><strong>02</strong><span data-i18n="statTwo">بازی هیجان‌انگیز</span></div>
+          <div><strong>03</strong><span data-i18n="statThree">جایزه‌های جذاب</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <div class="floating-card card-one">🎧</div>
+        <div class="floating-card card-two">🎁</div>
+        <div class="floating-card card-three">⚡</div>
+        <div class="hero-circle">
+          <span>PLAY</span>
+          <strong>ORA</strong>
+          <small>YOUR WORLD OF FUN</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow" data-i18n="shopTag">منتخب PLAYORA</span>
+          <h2 data-i18n="shopTitle">محصولات محبوب</h2>
+        </div>
+        <p data-i18n="shopSubtitle">چیزهایی که حال و هوایت را عوض می‌کنند.</p>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="game-section" id="games">
+      <div class="game-copy">
+        <span class="eyebrow" data-i18n="gameTag">PLAY & WIN</span>
+        <h2 data-i18n="gameTitle">شانس خودت رو امتحان کن!</h2>
+        <p data-i18n="gameText">
+          گردونه را بچرخان و شانس برنده شدن تخفیف و جایزه‌های ویژه را داشته باش.
+        </p>
+        <button class="primary-btn" id="spinBtn" data-i18n="spinButton">
+          چرخاندن گردونه
+        </button>
+        <p class="prize-message" id="prizeMessage" aria-live="polite"></p>
+      </div>
+
+      <div class="wheel-area">
+        <div class="wheel-pointer"></div>
+        <div class="wheel" id="wheel">
+          <div class="wheel-label label-1">10%</div>
+          <div class="wheel-label label-2">20 P</div>
+          <div class="wheel-label label-3">FREE</div>
+          <div class="wheel-label label-4">TRY</div>
+          <div class="wheel-label label-5">15%</div>
+          <div class="wheel-label label-6">50 P</div>
+          <div class="wheel-label label-7">5%</div>
+          <div class="wheel-label label-8">GIFT</div>
+          <div class="wheel-center">GO!</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-icon">✦</div>
+      <span class="eyebrow" data-i18n="aboutTag">درباره PLAYORA</span>
+      <h2 data-i18n="aboutTitle">اینجا خرید، یک ماجراجویی است.</h2>
+      <p data-i18n="aboutText">
+        PLAYORA ترکیبی از خرید آنلاین، سرگرمی و تجربه‌های تعاملی است.
+        ما اینجاییم تا هر بار که به ما سر می‌زنی، یک اتفاق تازه منتظرت باشد.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">PLAY<span>ORA</span><i>.</i></a>
+    <p data-i18n="footerText">خرید کن. بازی کن. کشف کن.</p>
+    <small>© 2026 PLAYORA. All rights reserved.</small>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
